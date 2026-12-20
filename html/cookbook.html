@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<title>Cookbook</title>
+	<link rel="stylesheet" href="../css/theme.css">
+	<link rel="stylesheet" href="../css/cookbook.css">
+</head>
+<body>
+<div class="page-wrapper">
+	<div class="book-area"></div>
+	<div class="page page-ingredients">
+		<div class="ingredient-slots basic-ingredients">
+			<template bind:for="ingredient in gm.ingredients">
+				<button bind:if="not ingredient.advancedIngredient" on:click="gm.purchaseIngredient(ingredient, $event)" class="ingredient-slot" bind:class.locked="not gm.unlockedIngredients.has(ingredient)" bind:attr.disabled="not gm.unlockedIngredients.has(ingredient)" bind:attr.data-food="ingredient.resource_path">
+					<img class="ingredient-icon" bind:attr.src="ingredient.texture.resource_path" alt="">
+					<span class="price">${{ ingredient.cost }}</span>
+					<img class="plus-icon" bind:if="gm.unlockedIngredients.has(ingredient) and gm.playerMoney >= ingredient.cost" src="../textures/cookbook/scene_main-plusbutton-frame-1.png" alt="">
+					<span class="food-tooltip">
+						<span class="food-name">{{ ingredient.foodName }}</span>
+					</span>
+				</button>
+			</template>
+		</div>
+		<hr class="separator">
+		<div class="ingredient-slots advanced-ingredients">
+			<template bind:for="ingredient in gm.ingredients">
+				<button bind:if="ingredient.advancedIngredient and not ingredient.isHidden" on:click="gm.purchaseIngredient(ingredient, $event)" class="ingredient-slot" bind:class.locked="not gm.unlockedIngredients.has(ingredient)" bind:attr.disabled="not gm.unlockedIngredients.has(ingredient)">
+					<img class="ingredient-icon" bind:attr.src="ingredient.texture.resource_path" alt="">
+					<span class="price">${{ ingredient.cost }}</span>
+					<img class="plus-icon" bind:if="gm.unlockedIngredients.has(ingredient) and gm.playerMoney >= ingredient.cost" src="../textures/cookbook/scene_main-plusbutton-frame-1.png" alt="">
+					<span class="food-tooltip">
+						<span class="food-name" bind:if="gm.unlockedIngredients.has(ingredient)">{{ ingredient.foodName }}</span>
+						<span class="recipe-ingredients">
+							<template bind:for="part in ingredient.requiredIngredients">
+								<span class="recipe-ingredient"><img bind:if="gm.unlockedIngredients.has(ingredient)" bind:attr.src="part.texture.resource_path" bind:attr.alt="part.foodName"><span class="unknown-ingredient" bind:if="not gm.unlockedIngredients.has(ingredient)">?</span></span>
+							</template>
+						</span>
+					</span>
+				</button>
+			</template>
+		</div>
+	</div>
+	<div class="page page-meals">
+		<div class="ingredient-slots meals">
+			<template bind:for="meal in gm.mealsOnPage()" bind:key="meal.resource_path">
+				<div class="ingredient-slot recipe" bind:class.locked="not gm.unlockedMeals.has(meal)" tabindex="0">
+					<img class="ingredient-icon" bind:attr.src="meal.texture.resource_path" alt="">
+					<span class="food-tooltip">
+						<span class="food-name" bind:if="gm.unlockedMeals.has(meal)">{{ meal.foodName }}</span>
+						<span class="recipe-ingredients">
+							<template bind:for="ingredient in meal.requiredIngredients">
+								<span class="recipe-ingredient"><img bind:if="gm.unlockedMeals.has(meal)" bind:attr.src="ingredient.texture.resource_path" bind:attr.alt="ingredient.foodName"><span class="unknown-ingredient" bind:if="not gm.unlockedMeals.has(meal)">?</span></span>
+							</template>
+						</span>
+					</span>
+				</div>
+			</template>
+		</div>
+		<div class="page-turner" bind:if="gm.mealPages() > 1">
+			<button class="page-arrow" on:click="gm.turnPage(-1)">&lt;</button>
+			<span class="page-number">{{ gm.mealPage + 1 }} of {{ gm.mealPages() }}</span>
+			<button class="page-arrow" on:click="gm.turnPage(1)">&gt;</button>
+		</div>
+	</div>
+</div>
+</body>
+</html>

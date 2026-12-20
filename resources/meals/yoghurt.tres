@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Food" format=3 uid="uid://c5yjte131pbax"]
+
+[ext_resource type="Script" uid="uid://scpsotc78lnp" path="res://scripts/food.gd" id="1_food"]
+[ext_resource type="Resource" uid="uid://u6mxtav5jq72" path="res://resources/ingredients/cream.tres" id="2_cream"]
+[ext_resource type="Resource" uid="uid://q8tsm7l85db4" path="res://resources/ingredients/mould.tres" id="3_mould"]
+[ext_resource type="Texture2D" uid="uid://r3o7wai5cdrh" path="res://textures/ss_meals/yoghurt.tres" id="4_art"]
+
+[resource]
+script = ExtResource("1_food")
+foodName = "Yoghurt"
+texture = ExtResource("4_art")
+requiredIngredients = Array[ExtResource("1_food")]([ExtResource("2_cream"), ExtResource("3_mould")])
+cookTime = 8000
+cost = 14

@@ -1,0 +1,35 @@
+.menu-wrapper {
+	display: flex;
+	flex-direction: column;
+	align-content: center;
+	justify-content: center;
+	align-items: center;
+	height: 100vh;
+	gap: 20px;
+}
+
+.menu-page {
+	background: var(--palette-37);
+}
+
+.menu-title {
+	margin: 0;
+	color: var(--palette-5);
+	font-family: var(--game-font);
+	font-size: 64px;
+	font-weight: normal;
+	line-height: 1;
+	text-transform: uppercase;
+}
+
+.menu-panel {
+	box-sizing: border-box;
+	padding: 32px;
+	border: 5px solid var(--palette-17);
+	background: var(--palette-4);
+	color: var(--palette-36);
+	font-family: var(--game-font);
+	font-size: 32px;
+	line-height: 1;
+	text-transform: uppercase;
+}

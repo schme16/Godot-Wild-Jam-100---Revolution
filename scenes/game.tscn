@@ -1,0 +1,363 @@
+[gd_scene format=3 uid="uid://x1i88nlpf3c5"]
+
+[ext_resource type="Texture2D" uid="uid://rix1gba5t041" path="res://textures/scene_main/scene_main-bench.tres" id="1_37s47"]
+[ext_resource type="Texture2D" uid="uid://d36glhphqfynq" path="res://textures/scene_main/scene_main-floor.tres" id="1_bt5mj"]
+[ext_resource type="Texture2D" uid="uid://cnwu4yv7othlr" path="res://textures/scene_main/scene_main-cashreg.tres" id="2_bt5mj"]
+[ext_resource type="Texture2D" uid="uid://d3jhacdaek1pc" path="res://textures/scene_main/scene_main-chairs.tres" id="3_e1j6l"]
+[ext_resource type="Texture2D" uid="uid://0sd0rsh1jpr1" path="res://textures/scene_main/scene_main-layer-21-pixels.tres" id="4_pl11u"]
+[ext_resource type="Texture2D" uid="uid://cj2ft34je06dp" path="res://textures/scene_main/scene_main-ordertodo-copy-copy-copy.tres" id="12_v2yb1"]
+[ext_resource type="Texture2D" uid="uid://ygmhnqyvmlpw" path="res://textures/scene_main/scene_main-ordertodo-copy-copy.tres" id="13_js0lu"]
+[ext_resource type="HtmlDocument" path="res://html/cookbook.html" id="13_trtic"]
+[ext_resource type="Texture2D" uid="uid://cdnjdknn8t13w" path="res://textures/scene_main/scene_main-ordertodo-copy.tres" id="14_gxtfn"]
+[ext_resource type="CssStyleSheet" path="res://css/cookbook.css" id="14_ir15t"]
+[ext_resource type="HtmlDocument" path="res://html/inventory-bar.html" id="15_rysoc"]
+[ext_resource type="Texture2D" uid="uid://djwltd2rsp2rb" path="res://textures/scene_main/scene_main-ordertodo.tres" id="15_twgab"]
+[ext_resource type="CssStyleSheet" path="res://css/inventory-bar.css" id="16_ssvqc"]
+[ext_resource type="PackedScene" uid="uid://wyv3ohdacx3r" path="res://prefabs/pig.tscn" id="19_5newe"]
+[ext_resource type="Script" uid="uid://bk5n0bxmvgv7e" path="res://scripts/show-recipe-button.gd" id="20_1kice"]
+[ext_resource type="Texture2D" uid="uid://dk2gtpu0qpedh" path="res://textures/scene_main/scene_main-table.tres" id="20_8ool0"]
+[ext_resource type="Texture2D" uid="uid://b80du3difbuvw" path="res://textures/scene_main/scene_main-walls.tres" id="22_05nbr"]
+[ext_resource type="PackedScene" uid="uid://bdbs3sbigvk8l" path="res://prefabs/microwave.tscn" id="24_e1j6l"]
+[ext_resource type="PackedScene" path="res://prefabs/shop.tscn" id="25_shop"]
+[ext_resource type="HtmlDocument" path="res://html/money-counter.html" id="26_money"]
+[ext_resource type="HtmlDocument" path="res://html/cookbook-button.html" id="27_book"]
+
+[node name="Game" type="ForkNode2D" unique_id=1698754305]
+layout_box_size = Vector2(1195, 720)
+layout_mode = 1
+layout_aspect = 0
+layout_anchor_left = 0.0
+layout_anchor_top = 0.0
+layout_anchor_right = 1.0
+layout_anchor_bottom = 1.0
+layout_offset_left = 0.0
+layout_offset_top = 0.0
+layout_offset_right = 0.0
+layout_offset_bottom = 0.0
+
+[node name="scene" type="ForkNode2D" parent="." unique_id=754119694]
+layout_box_size = Vector2(1195, 720)
+layout_mode = 1
+layout_aspect = 0
+layout_anchor_left = 0.0
+layout_anchor_top = 0.0
+layout_anchor_right = 1.0
+layout_anchor_bottom = 1.0
+layout_offset_left = 0.0
+layout_offset_top = 0.0
+layout_offset_right = 0.0
+layout_offset_bottom = 0.0
+
+[node name="ColorRect" type="ColorRect" parent="scene" unique_id=1441610649]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -2671.0
+offset_top = -3014.0
+offset_right = 6438.0
+offset_bottom = 3397.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 19
+size_flags_vertical = 19
+color = Color(0.54901963, 0.47058824, 0.64705884, 1)
+metadata/_edit_lock_ = true
+
+[node name="SceneMainFloor" type="Sprite2D" parent="scene" unique_id=177076682]
+position = Vector2(597.5, 360)
+scale = Vector2(2.6674106, 2.6666667)
+layout_mode = 1
+layout_aspect = 0
+layout_anchor_left = 0.0
+layout_anchor_top = 0.0
+layout_anchor_right = 1.0
+layout_anchor_bottom = 1.0
+layout_offset_left = 0.0
+layout_offset_top = 0.0
+layout_offset_right = 0.0
+layout_offset_bottom = 0.0
+texture = ExtResource("1_bt5mj")
+metadata/_edit_lock_ = true
+
+[node name="SceneMainWalls" type="Sprite2D" parent="scene" unique_id=1738048704]
+position = Vector2(597.5, 360)
+scale = Vector2(2.6674106, 2.6666667)
+layout_mode = 1
+layout_aspect = 0
+layout_anchor_left = 0.0
+layout_anchor_top = 0.0
+layout_anchor_right = 1.0
+layout_anchor_bottom = 1.0
+layout_offset_left = 0.0
+layout_offset_top = 0.0
+layout_offset_right = 0.0
+layout_offset_bottom = 0.0
+texture = ExtResource("22_05nbr")
+metadata/_edit_lock_ = true
+
+[node name="SceneMainBench" type="Sprite2D" parent="scene" unique_id=2070172319]
+position = Vector2(597.5, 360)
+scale = Vector2(2.6674106, 2.6666667)
+layout_mode = 1
+layout_aspect = 0
+layout_anchor_left = 0.0
+layout_anchor_top = 0.0
+layout_anchor_right = 1.0
+layout_anchor_bottom = 1.0
+layout_offset_left = 0.0
+layout_offset_top = 0.0
+layout_offset_right = 0.0
+layout_offset_bottom = 0.0
+texture = ExtResource("1_37s47")
+metadata/_edit_lock_ = true
+
+[node name="SceneMainCashreg" type="Sprite2D" parent="scene" unique_id=95336209]
+position = Vector2(597.5, 360)
+scale = Vector2(2.6674106, 2.6666667)
+layout_mode = 1
+layout_aspect = 0
+layout_anchor_left = 0.0
+layout_anchor_top = 0.0
+layout_anchor_right = 1.0
+layout_anchor_bottom = 1.0
+layout_offset_left = 0.0
+layout_offset_top = 0.0
+layout_offset_right = 0.0
+layout_offset_bottom = 0.0
+texture = ExtResource("2_bt5mj")
+
+[node name="SceneMainSign" type="Sprite2D" parent="scene" unique_id=1566279322]
+position = Vector2(597.5, 360)
+scale = Vector2(2.6674106, 2.6666667)
+layout_mode = 1
+layout_aspect = 0
+layout_anchor_left = 0.0
+layout_anchor_top = 0.0
+layout_anchor_right = 1.0
+layout_anchor_bottom = 1.0
+layout_offset_left = 0.0
+layout_offset_top = 0.0
+layout_offset_right = 0.0
+layout_offset_bottom = 0.0
+texture = ExtResource("4_pl11u")
+metadata/_edit_lock_ = true
+
+[node name="SceneMainOrderTodo1" type="Sprite2D" parent="scene" unique_id=904638844]
+position = Vector2(597.5, 360)
+scale = Vector2(2.6674106, 2.6666667)
+layout_mode = 1
+layout_aspect = 0
+layout_anchor_left = 0.0
+layout_anchor_top = 0.0
+layout_anchor_right = 1.0
+layout_anchor_bottom = 1.0
+layout_offset_left = 0.0
+layout_offset_top = 0.0
+layout_offset_right = 0.0
+layout_offset_bottom = 0.0
+texture = ExtResource("15_twgab")
+
+[node name="SceneMainOrderTodo2" type="Sprite2D" parent="scene" unique_id=1067162065]
+position = Vector2(600, 361)
+scale = Vector2(2.6674106, 2.6666667)
+layout_mode = 1
+layout_aspect = 0
+layout_anchor_left = 0.0
+layout_anchor_top = 0.0
+layout_anchor_right = 1.0
+layout_anchor_bottom = 1.0
+layout_offset_left = 2.5
+layout_offset_top = 1.0
+layout_offset_right = 2.5
+layout_offset_bottom = 1.0
+texture = ExtResource("14_gxtfn")
+
+[node name="SceneMainOrderTodo3" type="Sprite2D" parent="scene" unique_id=436116958]
+position = Vector2(597.5, 360)
+scale = Vector2(2.6674106, 2.6666667)
+layout_mode = 1
+layout_aspect = 0
+layout_anchor_left = 0.0
+layout_anchor_top = 0.0
+layout_anchor_right = 1.0
+layout_anchor_bottom = 1.0
+layout_offset_left = 0.0
+layout_offset_top = 0.0
+layout_offset_right = 0.0
+layout_offset_bottom = 0.0
+texture = ExtResource("13_js0lu")
+
+[node name="SceneMainOrderTodo4" type="Sprite2D" parent="scene" unique_id=891255452]
+position = Vector2(597.5, 360)
+scale = Vector2(2.6674106, 2.6666667)
+layout_mode = 1
+layout_aspect = 0
+layout_anchor_left = 0.0
+layout_anchor_top = 0.0
+layout_anchor_right = 1.0
+layout_anchor_bottom = 1.0
+layout_offset_left = 0.0
+layout_offset_top = 0.0
+layout_offset_right = 0.0
+layout_offset_bottom = 0.0
+texture = ExtResource("12_v2yb1")
+
+[node name="table-and-chairs" type="Marker2D" parent="scene" unique_id=156293759]
+position = Vector2(163, -27)
+
+[node name="SceneMainChairs" type="Sprite2D" parent="scene/table-and-chairs" unique_id=1713725219]
+position = Vector2(175.5, 210)
+scale = Vector2(2.6674106, 2.6666667)
+texture = ExtResource("3_e1j6l")
+metadata/_edit_lock_ = true
+
+[node name="SceneMainTable" type="Sprite2D" parent="scene/table-and-chairs" unique_id=1213090830]
+position = Vector2(175.5, 210)
+scale = Vector2(2.6674106, 2.6666667)
+texture = ExtResource("20_8ool0")
+metadata/_edit_lock_ = true
+
+[node name="seat-left" type="Marker2D" parent="scene/table-and-chairs" unique_id=257855368 groups=["seats"]]
+position = Vector2(306.2, 535.3)
+
+[node name="seat-right" type="Marker2D" parent="scene/table-and-chairs" unique_id=2018961598 groups=["seats"]]
+position = Vector2(428.9, 514)
+scale = Vector2(-1, 1)
+
+[node name="table-and-chairs2" type="Marker2D" parent="scene" unique_id=29663113]
+position = Vector2(298, -12)
+
+[node name="SceneMainChairs" type="Sprite2D" parent="scene/table-and-chairs2" unique_id=1640942661]
+position = Vector2(201.5, 286)
+scale = Vector2(2.6674106, 2.6666667)
+texture = ExtResource("3_e1j6l")
+metadata/_edit_lock_ = true
+
+[node name="SceneMainTable" type="Sprite2D" parent="scene/table-and-chairs2" unique_id=1786838350]
+position = Vector2(201.5, 286)
+scale = Vector2(2.6674106, 2.6666667)
+texture = ExtResource("20_8ool0")
+metadata/_edit_lock_ = true
+
+[node name="seat-left" type="Marker2D" parent="scene/table-and-chairs2" unique_id=1590116604 groups=["seats"]]
+position = Vector2(332.2, 611.3)
+
+[node name="seat-right" type="Marker2D" parent="scene/table-and-chairs2" unique_id=187567692 groups=["seats"]]
+position = Vector2(454.9, 590)
+scale = Vector2(-1, 1)
+
+[node name="microwaves" type="Marker2D" parent="scene" unique_id=1691285342]
+scale = Vector2(2.667, 2.667)
+
+[node name="microwave6" parent="scene/microwaves" unique_id=160264878 node_paths=PackedStringArray("sprites") instance=ExtResource("24_e1j6l")]
+position = Vector2(325, 133)
+sprites = {
+"closed": NodePath("closed"),
+"cooking": NodePath("cooking"),
+"done": NodePath("done"),
+"open": NodePath("open")
+}
+
+[node name="microwave5" parent="scene/microwaves" unique_id=838931738 node_paths=PackedStringArray("sprites") instance=ExtResource("24_e1j6l")]
+position = Vector2(262, 102)
+sprites = {
+"closed": NodePath("closed"),
+"cooking": NodePath("cooking"),
+"done": NodePath("done"),
+"open": NodePath("open")
+}
+
+[node name="microwave4" parent="scene/microwaves" unique_id=215703737 node_paths=PackedStringArray("sprites") instance=ExtResource("24_e1j6l")]
+position = Vector2(196, 68)
+sprites = {
+"closed": NodePath("closed"),
+"cooking": NodePath("cooking"),
+"done": NodePath("done"),
+"open": NodePath("open")
+}
+
+[node name="microwave" parent="scene/microwaves" unique_id=1375627908 node_paths=PackedStringArray("sprites") instance=ExtResource("24_e1j6l")]
+position = Vector2(198.5, 17)
+sprites = {
+"closed": NodePath("closed"),
+"cooking": NodePath("cooking"),
+"done": NodePath("done"),
+"open": NodePath("open")
+}
+
+[node name="microwave2" parent="scene/microwaves" unique_id=1552339649 node_paths=PackedStringArray("sprites") instance=ExtResource("24_e1j6l")]
+position = Vector2(264.5, 51)
+sprites = {
+"closed": NodePath("closed"),
+"cooking": NodePath("cooking"),
+"done": NodePath("done"),
+"open": NodePath("open")
+}
+
+[node name="microwave3" parent="scene/microwaves" unique_id=2145548157 node_paths=PackedStringArray("sprites") instance=ExtResource("24_e1j6l")]
+position = Vector2(327.25, 82)
+sprites = {
+"closed": NodePath("closed"),
+"cooking": NodePath("cooking"),
+"done": NodePath("done"),
+"open": NodePath("open")
+}
+
+[node name="shop" parent="scene" unique_id=1370798501 instance=ExtResource("25_shop")]
+scale = Vector2(2.667, 2.667)
+minOrderGap = 15000.0
+maxOrderGap = 30000.0
+minChatGap = 8000.0
+maxChatGap = 20000.0
+
+[node name="Pig" parent="scene" unique_id=630848462 instance=ExtResource("19_5newe")]
+position = Vector2(984, 537)
+scale = Vector2(3, 3)
+pointer_cursor_shape = 6
+frame_progress = 0.90200233
+
+[node name="inventory-bar" type="HtmlView" parent="scene" unique_id=676706159]
+custom_minimum_size = Vector2(0, 80)
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -79.0
+offset_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_vertical = 26
+document = ExtResource("15_rysoc")
+stylesheets = Array[CssStyleSheet]([ExtResource("16_ssvqc")])
+
+[node name="cookbook" type="HtmlView" parent="scene" unique_id=2074338704]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 22
+size_flags_vertical = 22
+document = ExtResource("13_trtic")
+stylesheets = Array[CssStyleSheet]([ExtResource("14_ir15t")])
+
+[node name="money-counter" type="HtmlView" parent="scene" unique_id=1196714833]
+offset_left = 10.0
+offset_top = 10.0
+offset_right = 210.0
+offset_bottom = 70.0
+mouse_filter = 2
+document = ExtResource("26_money")
+
+[node name="cookbook-button" type="HtmlView" parent="." unique_id=77872608]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -117.0
+offset_top = 11.0
+offset_right = -13.0
+offset_bottom = 73.0
+grow_horizontal = 0
+document = ExtResource("27_book")
+script = ExtResource("20_1kice")

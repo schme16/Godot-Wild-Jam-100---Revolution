@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Food" format=3 uid="uid://dvhc4ldwges55"]
+
+[ext_resource type="Script" uid="uid://scpsotc78lnp" path="res://scripts/food.gd" id="1_yyuvv"]
+[ext_resource type="Resource" uid="uid://b1mhebmm7c18h" path="res://resources/ingredients/apple.tres" id="2_n6wfk"]
+[ext_resource type="Resource" uid="uid://c78fekstrs6ol" path="res://resources/ingredients/flour.tres" id="3_owrix"]
+[ext_resource type="Texture2D" uid="uid://faqf85aobjaj" path="res://textures/ss_meals/apple_pie.tres" id="4_n6wfk"]
+
+[resource]
+script = ExtResource("1_yyuvv")
+foodName = "Apple Pie"
+texture = ExtResource("4_n6wfk")
+requiredIngredients = Array[ExtResource("1_yyuvv")]([ExtResource("2_n6wfk"), ExtResource("3_owrix")])
+cookTime = 10000
+cost = 9

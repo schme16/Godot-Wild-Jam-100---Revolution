@@ -1,0 +1,20 @@
+.money-counter {
+	display: inline-block;
+	box-sizing: border-box;
+	min-width: 70px;
+	padding: 9px 10px 2px;
+	/*The inventory bar's frame, at half the size*/
+	border: 5px solid transparent;
+	border-image: url("../textures/scene_main/money-frame.png") 8 fill / 10.67px;
+	image-rendering: pixelated;
+	text-align: center;
+}
+
+.money {
+	display: inline-block;
+	color: var(--palette-36);
+	font-family: var(--game-font);
+	font-size: 32px;
+	font-weight: bold;
+	line-height: 1;
+}

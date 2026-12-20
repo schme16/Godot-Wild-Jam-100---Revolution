@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<title>Options</title>
+	<link rel="stylesheet" href="../css/theme.css">
+	<link rel="stylesheet" href="../css/menu.css">
+	<link rel="stylesheet" href="../css/options.css">
+</head>
+<body class="menu-page">
+<div class="menu-wrapper">
+	<h1 class="menu-title">Options</h1>
+	<div class="menu-panel options">
+		<label class="option">
+			<span class="option-name">Music</span>
+			<input class="volume" type="range" min="0" max="1" step="0.05" bind:value="PlayerSettings.audio_music">
+			<span class="volume-number">{{ roundi(PlayerSettings.audio_music * 100) }}</span>
+		</label>
+		<label class="option">
+			<span class="option-name">Sounds</span>
+			<input class="volume" type="range" min="0" max="1" step="0.05" bind:value="PlayerSettings.audio_sfx" on:change="gm.playPop()">
+			<span class="volume-number">{{ roundi(PlayerSettings.audio_sfx * 100) }}</span>
+		</label>
+		<div class="option">
+			<span class="option-name">Fullscreen</span>
+			<button class="button toggle" on:click="PlayerSettings.set_value('video/fullscreen', not PlayerSettings.video_fullscreen)">{{ "On" if PlayerSettings.video_fullscreen else "Off" }}</button>
+		</div>
+	</div>
+	<button class="button menu-item" on:click="gm.closeOptions()">Back</button>
+</div>
+</body>
+</html>

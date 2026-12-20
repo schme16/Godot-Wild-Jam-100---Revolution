@@ -1,0 +1,45 @@
+.book {
+	background-color: transparent;;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	box-sizing: border-box;
+	width: 100px;
+	height: auto;
+	aspect-ratio: 143/80;
+	margin: 2px;
+	padding: 14px 0 0;
+	border: none;
+	background-image: url("../textures/cookbook/mw-cookedbookpage.png"), url("../textures/cookbook/mw-cookedbookcover.png");
+	background-repeat: no-repeat;
+	background-size: calc(100% - 7px), 100%;
+	background-position: 4px 0, 0 7px;
+	image-rendering: pixelated;
+	color: var(--palette-36);
+	cursor: pointer;
+	font-family: var(--game-font);
+	font-size: 24px;
+	line-height: 1;
+	text-align: center;
+}
+
+.book:hover {
+	filter: drop-shadow(2px 0 var(--outline-colour)) drop-shadow(-2px 0 var(--outline-colour)) drop-shadow(0 2px var(--outline-colour)) drop-shadow(0 -2px var(--outline-colour));
+}
+
+.book:active {
+	filter: brightness(0.80) drop-shadow(2px 0 var(--outline-colour)) drop-shadow(-2px 0 var(--outline-colour)) drop-shadow(0 2px var(--outline-colour)) drop-shadow(0 -2px var(--outline-colour));
+	transform: translateY(2px);
+}
+
+.book-name {
+	display: none;
+	white-space: nowrap;
+	pointer-events: none;
+	margin-top: -15px;
+}
+
+.book:hover .book-name,
+.book:focus-visible .book-name {
+	display: block;
+}

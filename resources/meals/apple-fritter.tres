@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Food" format=3 uid="uid://brai4dt5yts5s"]
+
+[ext_resource type="Script" uid="uid://scpsotc78lnp" path="res://scripts/food.gd" id="1_food"]
+[ext_resource type="Resource" uid="uid://b7wc5a2n0dv6e" path="res://resources/ingredients/egg.tres" id="2_egg"]
+[ext_resource type="Resource" uid="uid://b1mhebmm7c18h" path="res://resources/ingredients/apple.tres" id="3_apple"]
+[ext_resource type="Texture2D" uid="uid://ckjpgos1tex1" path="res://textures/ss_meals/apple_fritter.tres" id="4_art"]
+
+[resource]
+script = ExtResource("1_food")
+foodName = "Apple Fritter"
+texture = ExtResource("4_art")
+requiredIngredients = Array[ExtResource("1_food")]([ExtResource("2_egg"), ExtResource("3_apple")])
+cookTime = 7000
+cost = 10

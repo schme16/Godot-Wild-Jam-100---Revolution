@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<title>Ghost</title>
+	<link rel="stylesheet" href="../css/theme.css">
+	<link rel="stylesheet" href="../css/ghost.css">
+</head>
+<body>
+<div class="ghost" bind:class.held="isHeld">
+	<img class="ghost-food" bind:if="food" bind:attr.src="food.texture.resource_path" alt="">
+	<span class="ghost-money" bind:if="not food">+${{ money }}</span>
+</div>
+</body>
+</html>

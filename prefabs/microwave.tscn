@@ -1,0 +1,88 @@
+[gd_scene format=3 uid="uid://bdbs3sbigvk8l"]
+
+[ext_resource type="Script" uid="uid://csix4ifl10ypk" path="res://scripts/microwave.gd" id="1_v74nr"]
+[ext_resource type="Texture2D" uid="uid://b2lxg3yt7nity" path="res://textures/scene_main/mw-mwclosed cooking.png" id="2_xlvjp"]
+[ext_resource type="Texture2D" uid="uid://b7ka8i1utnxqk" path="res://textures/scene_main/mw-mwdone.png" id="3_eb7mt"]
+[ext_resource type="Texture2D" uid="uid://ccnlimiq4w20n" path="res://textures/scene_main/mw-mwclosed.png" id="4_fwhnq"]
+[ext_resource type="Texture2D" uid="uid://dt76u267ry8xn" path="res://textures/scene_main/mw-mwcopen.png" id="5_j2w7q"]
+[ext_resource type="Texture2D" uid="uid://dla31ejwfb0ry" path="res://textures/scene_main/mw-spot 1.png" id="6_j2w7q"]
+[ext_resource type="Script" uid="uid://cpqerkbhcy5rm" path="res://scripts/microwave-item-slot.gd" id="7_87to0"]
+[ext_resource type="Texture2D" uid="uid://dx2o6505ivrn5" path="res://textures/scene_main/mw-triangle 1.png" id="8_mwtoa"]
+[ext_resource type="AnimationLibrary" uid="uid://chua4s1lh6lw0" path="res://animations/microwave-slots.res" id="9_87to0"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_drop"]
+size = Vector2(56, 42)
+
+[node name="microwave" type="ForkNode2D" unique_id=160264878 node_paths=PackedStringArray("sprites")]
+layout_fit_children = true
+pointer_filter = 0
+pointer_cursor_shape = 2
+script = ExtResource("1_v74nr")
+sprites = {
+"closed": NodePath("closed"),
+"cooking": NodePath("cooking"),
+"done": NodePath("done"),
+"open": NodePath("open")
+}
+metadata/_edit_lock_ = true
+
+[node name="cooking" type="Sprite2D" parent="." unique_id=1243189447]
+visible = false
+position = Vector2(51, 25)
+texture = ExtResource("2_xlvjp")
+offset = Vector2(-0.5, -0.5)
+
+[node name="done" type="Sprite2D" parent="." unique_id=724142406]
+visible = false
+position = Vector2(51, 25)
+texture = ExtResource("3_eb7mt")
+offset = Vector2(-0.5, -0.5)
+
+[node name="closed" type="Sprite2D" parent="." unique_id=348699477]
+position = Vector2(51, 25)
+texture = ExtResource("4_fwhnq")
+offset = Vector2(-0.5, -0.5)
+
+[node name="open" type="Sprite2D" parent="." unique_id=526634688]
+visible = false
+position = Vector2(38, 24)
+texture = ExtResource("5_j2w7q")
+offset = Vector2(0, 0.5)
+
+[node name="item-slots" type="Node2D" parent="." unique_id=2069499689]
+
+[node name="slot" type="ForkSprite2D" parent="item-slots" unique_id=652425977 node_paths=PackedStringArray("animationPlayer")]
+position = Vector2(42, 9)
+texture = ExtResource("6_j2w7q")
+script = ExtResource("7_87to0")
+animationPlayer = NodePath("AnimationPlayer")
+
+[node name="slot-triangle" type="Sprite2D" parent="item-slots/slot" unique_id=1309263699]
+position = Vector2(0, -16)
+texture = ExtResource("8_mwtoa")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="item-slots/slot" unique_id=655305044]
+libraries/ = ExtResource("9_87to0")
+autoplay = &"microwave-arrow-bounce"
+
+[node name="slot2" type="ForkSprite2D" parent="item-slots" unique_id=1590494720 node_paths=PackedStringArray("animationPlayer")]
+position = Vector2(58, 17)
+texture = ExtResource("6_j2w7q")
+script = ExtResource("7_87to0")
+animationPlayer = NodePath("AnimationPlayer")
+
+[node name="slot-triangle" type="Sprite2D" parent="item-slots/slot2" unique_id=940253012]
+position = Vector2(0, -16)
+texture = ExtResource("8_mwtoa")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="item-slots/slot2" unique_id=116140092]
+libraries/ = ExtResource("9_87to0")
+autoplay = &"microwave-arrow-bounce"
+
+[node name="drop-zone" type="DropZone2D" parent="."]
+position = Vector2(50, 11)
+shape = SubResource("RectangleShape2D_drop")
+
+[connection signal="pointer_entered" from="." to="." method="pointer_entered"]
+[connection signal="pointer_exited" from="." to="." method="pointer_exited"]
+[connection signal="pointer_input" from="." to="." method="pointer_input"]

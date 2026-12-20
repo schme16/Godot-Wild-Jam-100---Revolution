@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Food" format=3 uid="uid://dw1aldfi03rol"]
+
+[ext_resource type="Script" uid="uid://scpsotc78lnp" path="res://scripts/food.gd" id="1_x216i"]
+[ext_resource type="Resource" uid="uid://nn5j4xl7lyv2" path="res://resources/ingredients/salt.tres" id="2_dfxao"]
+[ext_resource type="Resource" uid="uid://b1mhebmm7c18h" path="res://resources/ingredients/apple.tres" id="3_p53sj"]
+[ext_resource type="Texture2D" uid="uid://laou2hkdgkfk" path="res://textures/ss_meals/salted_apple.tres" id="4_en54c"]
+
+[resource]
+script = ExtResource("1_x216i")
+foodName = "Salted Apple"
+texture = ExtResource("4_en54c")
+requiredIngredients = Array[ExtResource("1_x216i")]([ExtResource("2_dfxao"), ExtResource("3_p53sj")])
+cookTime = 4000
+cost = 6

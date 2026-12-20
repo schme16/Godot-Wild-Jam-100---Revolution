@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Food" format=3 uid="uid://buwpr0infrolw"]
+
+[ext_resource type="Script" uid="uid://scpsotc78lnp" path="res://scripts/food.gd" id="1_food"]
+[ext_resource type="Resource" uid="uid://ct4cokprtiub8" path="res://resources/ingredients/corn.tres" id="2_corn"]
+[ext_resource type="Resource" uid="uid://q8tsm7l85db4" path="res://resources/ingredients/mould.tres" id="3_mould"]
+[ext_resource type="Texture2D" uid="uid://cyrt0gvjnng4v" path="res://textures/ss_meals/corn_smut.tres" id="4_art"]
+
+[resource]
+script = ExtResource("1_food")
+foodName = "Corn Smut"
+texture = ExtResource("4_art")
+requiredIngredients = Array[ExtResource("1_food")]([ExtResource("2_corn"), ExtResource("3_mould")])
+cookTime = 7000
+cost = 14

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="Food" format=3 uid="uid://bh5ttr40wr683"]
+
+[ext_resource type="Script" uid="uid://scpsotc78lnp" path="res://scripts/food.gd" id="1_ddhgj"]
+[ext_resource type="Resource" uid="uid://b31bdgpmif8d8" path="res://resources/ingredients/water.tres" id="2_ob31r"]
+[ext_resource type="Resource" uid="uid://c78fekstrs6ol" path="res://resources/ingredients/flour.tres" id="3_mjy8v"]
+[ext_resource type="Texture2D" uid="uid://c70cfpxdveqy3" path="res://textures/ss_ingredients/ss_ingredients-bread.png" id="5_dk0bu"]
+
+[resource]
+script = ExtResource("1_ddhgj")
+foodName = "Bread"
+texture = ExtResource("5_dk0bu")
+advancedIngredient = true
+requiredIngredients = Array[ExtResource("1_ddhgj")]([ExtResource("2_ob31r"), ExtResource("3_mjy8v")])
+cookTime = 8000
+cost = 5

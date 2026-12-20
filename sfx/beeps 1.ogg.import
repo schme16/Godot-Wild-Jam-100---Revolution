@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dlpxbu0ncmbo"
+path="res://.godot/imported/beeps 1.ogg-2637ced2b4d8969a216befb526f858d3.oggvorbisstr"
+
+[deps]
+
+source_file="res://sfx/beeps 1.ogg"
+dest_files=["res://.godot/imported/beeps 1.ogg-2637ced2b4d8969a216befb526f858d3.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

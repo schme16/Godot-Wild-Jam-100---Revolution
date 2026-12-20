@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://ckb8c1j56k1gs"]
+
+[ext_resource type="Texture2D" uid="uid://ciiqjs30puf54" path="res://icon.svg" id="1_6qcd2"]
+[ext_resource type="Script" uid="uid://scpsotc78lnp" path="res://scripts/food.gd" id="2_7fib7"]
+[ext_resource type="Resource" uid="uid://5mt1lvy6lsgt" path="res://resources/meals/baked-potato.tres" id="2_p0obr"]
+
+[node name="BaseFood" type="Node2D" unique_id=550643896]
+script = ExtResource("2_7fib7")
+required_ingredients = Array[ExtResource("2_7fib7")]([ExtResource("2_p0obr")])
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=851898916]
+texture = ExtResource("1_6qcd2")

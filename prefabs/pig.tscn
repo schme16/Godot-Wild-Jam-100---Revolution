@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://wyv3ohdacx3r"]
+
+[ext_resource type="PackedScene" path="res://textures/vortex-pig/pig.tscn" id="1_pig"]
+[ext_resource type="Script" uid="uid://bp7t5q8mwr26n" path="res://scripts/pig.gd" id="2_pig"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_drop"]
+size = Vector2(28, 47)
+
+[node name="Pig" unique_id=2052520333 instance=ExtResource("1_pig")]
+animation = &"idle"
+autoplay = "idle"
+pointer_filter = 0
+pointer_cursor_shape = 7
+script = ExtResource("2_pig")
+
+[node name="drop-zone" type="DropZone2D" parent="." index="0" unique_id=1691835767]
+position = Vector2(0, -8.5)
+shape = SubResource("RectangleShape2D_drop")

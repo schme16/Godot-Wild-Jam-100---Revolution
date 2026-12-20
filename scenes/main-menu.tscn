@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://dumcrohn8pg0n"]
+
+[ext_resource type="HtmlDocument" path="res://html/menu.html" id="1_u4kki"]
+[ext_resource type="CssStyleSheet" path="res://css/menu.css" id="2_hf3n6"]
+[ext_resource type="Script" uid="uid://d1hqsgrbsmfum" path="res://scripts/main_menu.gd" id="3_hf3n6"]
+[ext_resource type="Texture2D" uid="uid://tknguckyg3oj" path="res://textures/bg/tuckr-frame-1.png" id="4_xg1py"]
+
+[node name="MainMenu" type="Control" unique_id=97567717]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 22
+size_flags_vertical = 22
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1452994301]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -5746.0
+offset_top = -4459.0
+offset_right = -4194.5967
+offset_bottom = -2372.6895
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(4.972322, 3.7027266)
+size_flags_horizontal = 19
+size_flags_vertical = 19
+color = Color(0.9098039, 0.8235294, 0.50980395, 1)
+metadata/_edit_lock_ = true
+
+[node name="HtmlView" type="HtmlView" parent="." unique_id=1687918186]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 406.0
+grow_horizontal = 2
+grow_vertical = 2
+document = ExtResource("1_u4kki")
+stylesheets = Array[CssStyleSheet]([ExtResource("2_hf3n6")])
+script = ExtResource("3_hf3n6")
+metadata/_edit_lock_ = true
+
+[node name="TuckrFrame1" type="Sprite2D" parent="." unique_id=786903576]
+position = Vector2(599, 211)
+scale = Vector2(2.395425, 2.3954248)
+texture = ExtResource("4_xg1py")
+metadata/_edit_lock_ = true

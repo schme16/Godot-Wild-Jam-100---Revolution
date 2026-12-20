@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<title>credits</title>
+	<link rel="stylesheet" href="../css/theme.css">
+	<link rel="stylesheet" href="../css/menu.css">
+</head>
+<body>
+<div class="menu-wrapper">
+	<button class="button menu-item" bind:if="gm.hasSave()" on:click="gm.continueGame()">Continue</button>
+	<button class="button menu-item" on:click="gm.startGame()">Start</button>
+	<button class="button menu-item" on:click="gm.LoadScene(gm.scenes['options'])">Options</button>
+	<button class="button menu-item" on:click="gm.LoadScene(gm.scenes['credits'])">Credits</button>
+</div>
+</body>
+</html>

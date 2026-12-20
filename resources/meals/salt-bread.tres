@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Food" format=3 uid="uid://v1m0j0tfberd"]
+
+[ext_resource type="Script" uid="uid://scpsotc78lnp" path="res://scripts/food.gd" id="1_food"]
+[ext_resource type="Resource" uid="uid://nn5j4xl7lyv2" path="res://resources/ingredients/salt.tres" id="2_salt"]
+[ext_resource type="Resource" uid="uid://bh5ttr40wr683" path="res://resources/ingredients/bread.tres" id="3_bread"]
+[ext_resource type="Texture2D" uid="uid://dc3nbblp04hgr" path="res://textures/ss_meals/saltbread.tres" id="4_art"]
+
+[resource]
+script = ExtResource("1_food")
+foodName = "Salt Bread"
+texture = ExtResource("4_art")
+requiredIngredients = Array[ExtResource("1_food")]([ExtResource("2_salt"), ExtResource("3_bread")])
+cookTime = 8000
+cost = 12

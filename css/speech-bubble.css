@@ -1,0 +1,31 @@
+.speech {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: flex-end;
+	height: 100vh;
+}
+
+.speech-text {
+	box-sizing: border-box;
+	max-width: 100%;
+	padding: 12px 14px 6px;
+	border: 3px solid var(--palette-36);
+	background: var(--palette-5);
+	color: var(--palette-36);
+	font-family: var(--game-font);
+	font-size: 24px;
+	line-height: 1;
+	text-align: center;
+}
+
+
+.speech-tail {
+	box-sizing: border-box;
+	width: 15px;
+	height: 18px;
+	margin-top: -3px;
+	border: 3px solid var(--palette-36);
+	border-top: none;
+	background: var(--palette-5);
+}

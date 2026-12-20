@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Food" format=3 uid="uid://c6ijwqi3jihum"]
+
+[ext_resource type="Script" uid="uid://scpsotc78lnp" path="res://scripts/food.gd" id="1_food"]
+[ext_resource type="Resource" uid="uid://b7wc5a2n0dv6e" path="res://resources/ingredients/egg.tres" id="2_egg"]
+[ext_resource type="Resource" uid="uid://b31bdgpmif8d8" path="res://resources/ingredients/water.tres" id="3_water"]
+[ext_resource type="Texture2D" uid="uid://bhu5gcmsj0ou7" path="res://textures/ss_meals/poached_egg.tres" id="4_art"]
+
+[resource]
+script = ExtResource("1_food")
+foodName = "Poached Egg"
+texture = ExtResource("4_art")
+requiredIngredients = Array[ExtResource("1_food")]([ExtResource("2_egg"), ExtResource("3_water")])
+cookTime = 5000
+cost = 8

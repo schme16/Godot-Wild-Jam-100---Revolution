@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Food" format=3 uid="uid://cac2xrt5ingcf"]
+
+[ext_resource type="Script" uid="uid://scpsotc78lnp" path="res://scripts/food.gd" id="1_tv4k7"]
+[ext_resource type="Resource" uid="uid://ct4cokprtiub8" path="res://resources/ingredients/corn.tres" id="2_r47i6"]
+[ext_resource type="Texture2D" uid="uid://be4q7dvc41106" path="res://textures/ss_meals/popcorn.tres" id="3_5p38x"]
+[ext_resource type="Resource" uid="uid://dvjb5voyduqv6" path="res://resources/ingredients/butter.tres" id="3_hdkf3"]
+
+[resource]
+script = ExtResource("1_tv4k7")
+foodName = "Popcorn"
+texture = ExtResource("3_5p38x")
+requiredIngredients = Array[ExtResource("1_tv4k7")]([ExtResource("2_r47i6"), ExtResource("3_hdkf3")])
+cookTime = 7000
+cost = 16

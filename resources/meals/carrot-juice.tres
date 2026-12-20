@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Food" format=3 uid="uid://dqyin8c6dtbs2"]
+
+[ext_resource type="Script" uid="uid://scpsotc78lnp" path="res://scripts/food.gd" id="1_elncb"]
+[ext_resource type="Resource" uid="uid://b31bdgpmif8d8" path="res://resources/ingredients/water.tres" id="2_elncb"]
+[ext_resource type="Resource" uid="uid://d3v23f4ofsk1d" path="res://resources/ingredients/carrot.tres" id="3_ltols"]
+[ext_resource type="Texture2D" uid="uid://ck5grvumb2pr4" path="res://textures/ss_meals/juice_carrot.tres" id="4_elncb"]
+
+[resource]
+script = ExtResource("1_elncb")
+foodName = "Carrot Juice"
+texture = ExtResource("4_elncb")
+requiredIngredients = Array[ExtResource("1_elncb")]([ExtResource("2_elncb"), ExtResource("3_ltols")])
+cookTime = 3000
+cost = 4

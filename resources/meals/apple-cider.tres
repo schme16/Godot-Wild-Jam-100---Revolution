@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Food" format=3 uid="uid://cehvwk36w1f2x"]
+
+[ext_resource type="Script" uid="uid://scpsotc78lnp" path="res://scripts/food.gd" id="1_food"]
+[ext_resource type="Resource" uid="uid://b1mhebmm7c18h" path="res://resources/ingredients/apple.tres" id="2_apple"]
+[ext_resource type="Resource" uid="uid://q8tsm7l85db4" path="res://resources/ingredients/mould.tres" id="3_mould"]
+[ext_resource type="Texture2D" uid="uid://b0betb5adp54y" path="res://textures/ss_meals/apple_cider.tres" id="4_art"]
+
+[resource]
+script = ExtResource("1_food")
+foodName = "Apple Cider"
+texture = ExtResource("4_art")
+requiredIngredients = Array[ExtResource("1_food")]([ExtResource("2_apple"), ExtResource("3_mould")])
+cookTime = 6000
+cost = 13

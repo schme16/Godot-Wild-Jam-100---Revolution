@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Food" format=3 uid="uid://1g5nttqmhnls"]
+
+[ext_resource type="Script" uid="uid://scpsotc78lnp" path="res://scripts/food.gd" id="1_food"]
+[ext_resource type="Resource" uid="uid://q8tsm7l85db4" path="res://resources/ingredients/mould.tres" id="2_mould"]
+[ext_resource type="Resource" uid="uid://b31bdgpmif8d8" path="res://resources/ingredients/water.tres" id="3_water"]
+[ext_resource type="Texture2D" uid="uid://dvawxrhw7fd6b" path="res://textures/ss_meals/beer.tres" id="4_art"]
+
+[resource]
+script = ExtResource("1_food")
+foodName = "Beer"
+texture = ExtResource("4_art")
+requiredIngredients = Array[ExtResource("1_food")]([ExtResource("2_mould"), ExtResource("3_water")])
+cookTime = 9000
+cost = 12

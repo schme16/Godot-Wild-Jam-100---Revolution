@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Food" format=3 uid="uid://b5g83fe5qn80j"]
+
+[ext_resource type="Script" uid="uid://scpsotc78lnp" path="res://scripts/food.gd" id="1_food"]
+[ext_resource type="Resource" uid="uid://dvjb5voyduqv6" path="res://resources/ingredients/butter.tres" id="2_butter"]
+[ext_resource type="Resource" uid="uid://q8tsm7l85db4" path="res://resources/ingredients/mould.tres" id="3_mould"]
+[ext_resource type="Texture2D" uid="uid://ceidyk6nrtnv3" path="res://textures/ss_meals/cultured_butter.tres" id="4_art"]
+
+[resource]
+script = ExtResource("1_food")
+foodName = "Cultured Butter"
+texture = ExtResource("4_art")
+requiredIngredients = Array[ExtResource("1_food")]([ExtResource("2_butter"), ExtResource("3_mould")])
+cookTime = 8000
+cost = 17

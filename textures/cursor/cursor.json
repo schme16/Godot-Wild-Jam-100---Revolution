@@ -1,0 +1,133 @@
+{
+  "meta": {
+    "app": "Frameling",
+    "format": "frameling-atlas",
+    "version": 1,
+    "image": "cursor.png",
+    "size": {
+      "w": 63,
+      "h": 42
+    },
+    "scale": 1,
+    "fps": 12,
+    "frameCount": 5
+  },
+  "frames": [
+    {
+      "index": 0,
+      "filename": "normal",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 21,
+        "h": 21
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 21,
+        "h": 21
+      },
+      "sourceSize": {
+        "w": 21,
+        "h": 21
+      },
+      "duration": 83
+    },
+    {
+      "index": 1,
+      "filename": "pointer",
+      "frame": {
+        "x": 21,
+        "y": 0,
+        "w": 21,
+        "h": 21
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 21,
+        "h": 21
+      },
+      "sourceSize": {
+        "w": 21,
+        "h": 21
+      },
+      "duration": 83
+    },
+    {
+      "index": 2,
+      "filename": "grab",
+      "frame": {
+        "x": 42,
+        "y": 0,
+        "w": 21,
+        "h": 21
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 21,
+        "h": 21
+      },
+      "sourceSize": {
+        "w": 21,
+        "h": 21
+      },
+      "duration": 83
+    },
+    {
+      "index": 3,
+      "filename": "grabbing",
+      "frame": {
+        "x": 0,
+        "y": 21,
+        "w": 21,
+        "h": 21
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 21,
+        "h": 21
+      },
+      "sourceSize": {
+        "w": 21,
+        "h": 21
+      },
+      "duration": 83
+    },
+    {
+      "index": 4,
+      "filename": "forbidden",
+      "frame": {
+        "x": 21,
+        "y": 21,
+        "w": 21,
+        "h": 21
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 21,
+        "h": 21
+      },
+      "sourceSize": {
+        "w": 21,
+        "h": 21
+      },
+      "duration": 83
+    }
+  ],
+  "animations": {}
+}

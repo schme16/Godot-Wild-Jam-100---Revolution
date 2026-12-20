@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="Food" format=3 uid="uid://cc7i6yln8maoh"]
+
+[ext_resource type="Script" uid="uid://scpsotc78lnp" path="res://scripts/food.gd" id="1_hp0fk"]
+[ext_resource type="Resource" uid="uid://b7wc5a2n0dv6e" path="res://resources/ingredients/egg.tres" id="2_qs1n0"]
+[ext_resource type="Texture2D" uid="uid://bd8j3qj73y3jx" path="res://textures/ss_meals/exploded_egg.tres" id="4_qs1n0"]
+
+[resource]
+script = ExtResource("1_hp0fk")
+foodName = "Exploded Egg"
+texture = ExtResource("4_qs1n0")
+requiredIngredients = Array[ExtResource("1_hp0fk")]([ExtResource("2_qs1n0")])
+cookTime = 5000
+cost = 7

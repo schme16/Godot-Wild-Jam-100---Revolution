@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Food" format=3 uid="uid://ft6ogvdea8gc"]
+
+[ext_resource type="Script" uid="uid://scpsotc78lnp" path="res://scripts/food.gd" id="1_food"]
+[ext_resource type="Resource" uid="uid://bdhswqa7f4jbm" path="res://resources/ingredients/potato.tres" id="2_potato"]
+[ext_resource type="Resource" uid="uid://s2o3kyypfgiu" path="res://resources/ingredients/milk.tres" id="3_milk"]
+[ext_resource type="Texture2D" uid="uid://rsxyq5jvbofs" path="res://textures/ss_meals/mashed_potato.tres" id="4_art"]
+
+[resource]
+script = ExtResource("1_food")
+foodName = "Mashed Potato"
+texture = ExtResource("4_art")
+requiredIngredients = Array[ExtResource("1_food")]([ExtResource("2_potato"), ExtResource("3_milk")])
+cookTime = 8000
+cost = 10

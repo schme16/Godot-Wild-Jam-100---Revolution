@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://re0p7hpjkuwm"]
+
+[ext_resource type="Script" uid="uid://mhm5fjal7oic" path="res://scripts/root-script.gd" id="1_rbvnv"]
+[ext_resource type="PackedScene" uid="uid://dumcrohn8pg0n" path="res://scenes/main-menu.tscn" id="2_wqde8"]
+[ext_resource type="PackedScene" uid="uid://x1i88nlpf3c5" path="res://scenes/game.tscn" id="3_k66au"]
+[ext_resource type="PackedScene" uid="uid://ce1b85n2odaec" path="res://scenes/options.tscn" id="4_w2dx7"]
+[ext_resource type="PackedScene" uid="uid://bjee4cu0rhist" path="res://scenes/pause-menu.tscn" id="5_k66au"]
+[ext_resource type="PackedScene" uid="uid://cthby75sq4ha6" path="res://scenes/credits.tscn" id="6_w2dx7"]
+
+[node name="Root" type="Node2D" unique_id=868549127]
+layout_box_size = Vector2(1195, 720)
+layout_mode = 1
+layout_aspect = 0
+layout_anchor_left = 0.0
+layout_anchor_top = 0.0
+layout_anchor_right = 1.0
+layout_anchor_bottom = 1.0
+layout_offset_left = 0.0
+layout_offset_top = 0.0
+layout_offset_right = 0.0
+layout_offset_bottom = 0.0
+script = ExtResource("1_rbvnv")
+scenes = Dictionary[String, PackedScene]({
+"credits": ExtResource("6_w2dx7"),
+"game": ExtResource("3_k66au"),
+"main-menu": ExtResource("2_wqde8"),
+"options": ExtResource("4_w2dx7"),
+"pause-menu": ExtResource("5_k66au")
+})

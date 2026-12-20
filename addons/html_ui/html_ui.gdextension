@@ -1,0 +1,15 @@
+[configuration]
+entry_symbol = "html_ui_library_init"
+compatibility_minimum = "4.8"
+
+[libraries]
+linux.editor.x86_64 = "bin/libhtml_ui.linux.editor.x86_64.so"
+linux.template_debug.x86_64 = "bin/libhtml_ui.linux.template_debug.x86_64.so"
+linux.template_release.x86_64 = "bin/libhtml_ui.linux.template_release.x86_64.so"
+windows.editor.x86_64 = "bin/libhtml_ui.windows.editor.x86_64.dll"
+windows.template_debug.x86_64 = "bin/libhtml_ui.windows.template_debug.x86_64.dll"
+windows.template_release.x86_64 = "bin/libhtml_ui.windows.template_release.x86_64.dll"
+web.template_debug.wasm32.threads = "bin/libhtml_ui.web.template_debug.wasm32.wasm"
+web.template_debug.wasm32.nothreads = "bin/libhtml_ui.web.template_debug.wasm32.nothreads.wasm"
+web.template_release.wasm32.threads = "bin/libhtml_ui.web.template_release.wasm32.wasm"
+web.template_release.wasm32.nothreads = "bin/libhtml_ui.web.template_release.wasm32.nothreads.wasm"

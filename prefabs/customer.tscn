@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://dlmc22cv68b7f"]
+
+[ext_resource type="Texture2D" path="res://textures/customer/customer-man.tres" id="1_man"]
+[ext_resource type="Script" uid="uid://bba0vfkn3tn5g" path="res://scripts/customer.gd" id="2_customer"]
+[ext_resource type="Texture2D" path="res://textures/customer/customer-lady.tres" id="3_lady"]
+
+[node name="Customer" type="ForkNode2D" unique_id=62363695]
+script = ExtResource("2_customer")
+looks = Array[Texture2D]([ExtResource("1_man"), ExtResource("3_lady")])
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=358673059]
+position = Vector2(4, -15)
+texture = ExtResource("1_man")

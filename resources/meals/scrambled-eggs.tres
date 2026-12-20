@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Food" format=3 uid="uid://yqe1rk5wxwx8"]
+
+[ext_resource type="Script" uid="uid://scpsotc78lnp" path="res://scripts/food.gd" id="1_12lym"]
+[ext_resource type="Resource" uid="uid://b7wc5a2n0dv6e" path="res://resources/ingredients/egg.tres" id="2_mjsi4"]
+[ext_resource type="Resource" uid="uid://s2o3kyypfgiu" path="res://resources/ingredients/milk.tres" id="3_s8qjt"]
+[ext_resource type="Texture2D" uid="uid://coonjb011dbva" path="res://textures/ss_meals/scrambled_eggs.tres" id="4_mjsi4"]
+
+[resource]
+script = ExtResource("1_12lym")
+foodName = "Egg Scrambies"
+texture = ExtResource("4_mjsi4")
+requiredIngredients = Array[ExtResource("1_12lym")]([ExtResource("2_mjsi4"), ExtResource("3_s8qjt")])
+cookTime = 6000
+cost = 11

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="Food" format=3 uid="uid://cl8rmlpadl04d"]
+
+[ext_resource type="Script" uid="uid://scpsotc78lnp" path="res://scripts/food.gd" id="1_u0gnr"]
+[ext_resource type="Resource" uid="uid://s2o3kyypfgiu" path="res://resources/ingredients/milk.tres" id="2_bgv0b"]
+[ext_resource type="Resource" uid="uid://q8tsm7l85db4" path="res://resources/ingredients/mould.tres" id="3_jxa70"]
+[ext_resource type="Texture2D" uid="uid://bidfhf14vqaxo" path="res://textures/ss_ingredients/ss_ingredients-cheese.png" id="4_jxa70"]
+
+[resource]
+script = ExtResource("1_u0gnr")
+foodName = "Cheese"
+texture = ExtResource("4_jxa70")
+advancedIngredient = true
+requiredIngredients = Array[ExtResource("1_u0gnr")]([ExtResource("2_bgv0b"), ExtResource("3_jxa70")])
+cookTime = 8000
+cost = 12

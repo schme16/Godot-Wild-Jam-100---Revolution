@@ -1,0 +1,15 @@
+[configuration]
+entry_symbol = "fork_features_library_init"
+compatibility_minimum = "4.5"
+
+[libraries]
+linux.editor.x86_64 = "bin/libfork_features.linux.editor.x86_64.so"
+linux.template_debug.x86_64 = "bin/libfork_features.linux.template_debug.x86_64.so"
+linux.template_release.x86_64 = "bin/libfork_features.linux.template_release.x86_64.so"
+windows.editor.x86_64 = "bin/libfork_features.windows.editor.x86_64.dll"
+windows.template_debug.x86_64 = "bin/libfork_features.windows.template_debug.x86_64.dll"
+windows.template_release.x86_64 = "bin/libfork_features.windows.template_release.x86_64.dll"
+web.template_debug.wasm32.threads = "bin/libfork_features.web.template_debug.wasm32.wasm"
+web.template_debug.wasm32.nothreads = "bin/libfork_features.web.template_debug.wasm32.nothreads.wasm"
+web.template_release.wasm32.threads = "bin/libfork_features.web.template_release.wasm32.wasm"
+web.template_release.wasm32.nothreads = "bin/libfork_features.web.template_release.wasm32.nothreads.wasm"

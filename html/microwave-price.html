@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<title>Microwave Price</title>
+	<link rel="stylesheet" href="../css/theme.css">
+	<link rel="stylesheet" href="../css/microwave-price.css">
+</head>
+<body>
+<button class="button price-button" on:click="microwave.buy()" bind:attr.disabled="gm.playerMoney < gm.microwaveCost()">${{ gm.microwaveCost() }}</button>
+</body>
+</html>

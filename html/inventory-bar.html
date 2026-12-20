@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<title>Inventory Bar</title>
+	<link rel="stylesheet" href="../css/theme.css">
+	<link rel="stylesheet" href="../css/inventory-bar.css">
+</head>
+<body>
+<div class="inventory-bar" on:dragover="gm.dragOverInventory($event)" on:drop="gm.dropOnInventory($event)">
+	<div class="inventory-side">
+		<template bind:for="ingredient in gm.inventoryOnPage('ingredients')" bind:key="ingredient.resource_path">
+			<div class="inventory-item" draggable="true" on:dragstart="gm.dragFood(ingredient, $event)" on:dragend="gm.endDrag(ingredient)" bind:class.away="gm.leftInBar(ingredient) <= 0" bind:attr.data-food="ingredient.resource_path">
+				<img class="inventory-icon" bind:attr.src="ingredient.texture.resource_path" bind:attr.alt="ingredient.foodName">
+				<span class="inventory-count">{{ gm.shownCount(ingredient) }}</span>
+			</div>
+		</template>
+		<div class="inventory-arrows" bind:if="gm.inventoryPageCount('ingredients') > 1">
+			<button class="inventory-arrow" on:click="gm.turnInventoryPage('ingredients', -1)">&lt;</button>
+			<button class="inventory-arrow" on:click="gm.turnInventoryPage('ingredients', 1)">&gt;</button>
+		</div>
+	</div>
+	<div class="inventory-divider"></div>
+	<div class="inventory-side">
+		<template bind:for="meal in gm.inventoryOnPage('meals')" bind:key="meal.resource_path">
+			<div class="inventory-item" draggable="true" on:dragstart="gm.dragFood(meal, $event)" on:dragend="gm.endDrag(meal)" bind:class.away="gm.leftInBar(meal) <= 0" bind:attr.data-food="meal.resource_path">
+				<img class="inventory-icon" bind:attr.src="meal.texture.resource_path" bind:attr.alt="meal.foodName">
+				<span class="inventory-count">{{ gm.shownCount(meal) }}</span>
+			</div>
+		</template>
+		<div class="inventory-arrows" bind:if="gm.inventoryPageCount('meals') > 1">
+			<button class="inventory-arrow" on:click="gm.turnInventoryPage('meals', -1)">&lt;</button>
+			<button class="inventory-arrow" on:click="gm.turnInventoryPage('meals', 1)">&gt;</button>
+		</div>
+	</div>
+</div>
+</body>
+</html>

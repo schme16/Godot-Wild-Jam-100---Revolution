@@ -1,0 +1,26 @@
+.credits {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 24px;
+	width: 420px;
+}
+
+.credit {
+	-godot-sound-press: url("../sfx/pop.ogg");
+	padding: 10px 16px 0;
+	border: 0;
+	border-bottom: 4px solid var(--palette-17);
+	background: none;
+	color: var(--palette-36);
+	cursor: pointer;
+	font-family: var(--game-font);
+	font-size: 64px;
+	line-height: 1;
+	text-transform: uppercase;
+}
+
+.credit:hover,
+.credit:focus-visible {
+	border-color: var(--palette-36);
+}

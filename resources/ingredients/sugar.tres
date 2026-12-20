@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Food" format=3 uid="uid://dx20q20blxb8t"]
+
+[ext_resource type="Script" uid="uid://scpsotc78lnp" path="res://scripts/food.gd" id="1_2g3bx"]
+[ext_resource type="Texture2D" uid="uid://cvfelwqjhhp63" path="res://textures/ss_ingredients/ss_ingredients-sugar.png" id="2_2g3bx"]
+
+[resource]
+script = ExtResource("1_2g3bx")
+foodName = "Sugar"
+texture = ExtResource("2_2g3bx")
+cost = 2

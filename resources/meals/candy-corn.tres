@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Food" format=3 uid="uid://dhmpx5qdb0qva"]
+
+[ext_resource type="Script" uid="uid://scpsotc78lnp" path="res://scripts/food.gd" id="1_food"]
+[ext_resource type="Resource" uid="uid://ct4cokprtiub8" path="res://resources/ingredients/corn.tres" id="2_corn"]
+[ext_resource type="Resource" uid="uid://dx20q20blxb8t" path="res://resources/ingredients/sugar.tres" id="3_sugar"]
+[ext_resource type="Texture2D" uid="uid://brot6kjsg7nlh" path="res://textures/ss_meals/candy_corn.tres" id="4_art"]
+
+[resource]
+script = ExtResource("1_food")
+foodName = "Candy Corn"
+texture = ExtResource("4_art")
+requiredIngredients = Array[ExtResource("1_food")]([ExtResource("2_corn"), ExtResource("3_sugar")])
+cookTime = 6000
+cost = 10

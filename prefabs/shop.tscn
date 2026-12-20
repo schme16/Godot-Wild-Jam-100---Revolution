@@ -1,0 +1,43 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/shop.gd" id="1_shop"]
+[ext_resource type="Script" path="res://scripts/order-board.gd" id="2_board"]
+[ext_resource type="PackedScene" path="res://prefabs/counter-slot.tscn" id="3_slot"]
+
+[node name="shop" type="Node2D"]
+script = ExtResource("1_shop")
+
+[node name="boards" type="Node2D" parent="."]
+
+[node name="board" type="Node2D" parent="boards"]
+position = Vector2(26, 158)
+script = ExtResource("2_board")
+
+[node name="board2" type="Node2D" parent="boards"]
+position = Vector2(64, 140)
+script = ExtResource("2_board")
+
+[node name="board3" type="Node2D" parent="boards"]
+position = Vector2(100, 120)
+script = ExtResource("2_board")
+
+[node name="board4" type="Node2D" parent="boards"]
+position = Vector2(137, 102)
+script = ExtResource("2_board")
+
+[node name="counter-slots" type="Node2D" parent="."]
+
+[node name="counter-slot" parent="counter-slots" instance=ExtResource("3_slot")]
+position = Vector2(80, 184)
+
+[node name="counter-slot2" parent="counter-slots" instance=ExtResource("3_slot")]
+position = Vector2(104, 172)
+
+[node name="counter-slot3" parent="counter-slots" instance=ExtResource("3_slot")]
+position = Vector2(128, 160)
+
+[node name="counter-slot4" parent="counter-slots" instance=ExtResource("3_slot")]
+position = Vector2(152, 148)
+
+[node name="customers" type="Node2D" parent="."]
+y_sort_enabled = true

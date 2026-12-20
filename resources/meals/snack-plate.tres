@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Food" format=3 uid="uid://dgpshugypmrgk"]
+
+[ext_resource type="Script" uid="uid://scpsotc78lnp" path="res://scripts/food.gd" id="1_ni0sx"]
+[ext_resource type="Resource" uid="uid://b1mhebmm7c18h" path="res://resources/ingredients/apple.tres" id="2_ni0sx"]
+[ext_resource type="Resource" uid="uid://d3v23f4ofsk1d" path="res://resources/ingredients/carrot.tres" id="3_l08xd"]
+[ext_resource type="Texture2D" uid="uid://df2hfopl13s5w" path="res://textures/ss_meals/snack_plate.tres" id="4_oyvqr"]
+
+[resource]
+script = ExtResource("1_ni0sx")
+foodName = "Plate of Snacks"
+texture = ExtResource("4_oyvqr")
+requiredIngredients = Array[ExtResource("1_ni0sx")]([ExtResource("2_ni0sx"), ExtResource("3_l08xd")])
+cookTime = 4000
+cost = 6

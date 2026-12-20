@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Food" format=3 uid="uid://5mt1lvy6lsgt"]
+
+[ext_resource type="Script" uid="uid://scpsotc78lnp" path="res://scripts/food.gd" id="1_acd1d"]
+[ext_resource type="Resource" uid="uid://dvjb5voyduqv6" path="res://resources/ingredients/butter.tres" id="2_a4n61"]
+[ext_resource type="Resource" uid="uid://bdhswqa7f4jbm" path="res://resources/ingredients/potato.tres" id="3_d2gs1"]
+[ext_resource type="Texture2D" uid="uid://cxqp21g4dl0fs" path="res://textures/ss_meals/baked_potato.tres" id="4_a4n61"]
+
+[resource]
+script = ExtResource("1_acd1d")
+foodName = "Baked Potato"
+texture = ExtResource("4_a4n61")
+requiredIngredients = Array[ExtResource("1_acd1d")]([ExtResource("2_a4n61"), ExtResource("3_d2gs1")])
+cookTime = 12000
+cost = 14

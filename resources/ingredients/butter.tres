@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="Food" format=3 uid="uid://dvjb5voyduqv6"]
+
+[ext_resource type="Script" uid="uid://scpsotc78lnp" path="res://scripts/food.gd" id="1_pmycd"]
+[ext_resource type="Resource" uid="uid://s2o3kyypfgiu" path="res://resources/ingredients/milk.tres" id="2_6301x"]
+[ext_resource type="Resource" uid="uid://nn5j4xl7lyv2" path="res://resources/ingredients/salt.tres" id="3_umjrf"]
+[ext_resource type="Texture2D" uid="uid://bmlarufdmr6cq" path="res://textures/ss_ingredients/ss_ingredients-butter.png" id="4_umjrf"]
+
+[resource]
+script = ExtResource("1_pmycd")
+foodName = "Butter"
+texture = ExtResource("4_umjrf")
+advancedIngredient = true
+requiredIngredients = Array[ExtResource("1_pmycd")]([ExtResource("2_6301x"), ExtResource("3_umjrf")])
+cookTime = 5000
+cost = 6

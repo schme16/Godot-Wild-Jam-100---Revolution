@@ -1,0 +1,210 @@
+.page-wrapper {
+	position: absolute;
+	inset: 20px;
+	background: url("../textures/cookbook/book.png") 0 0 / 100% 100% no-repeat;
+	image-rendering: pixelated;
+	pointer-events: none;
+}
+
+.book-area {
+	position: absolute;
+	top: 2px;
+	bottom: 70px;
+	left: 55px;
+	right: 64px;
+	pointer-events: auto;
+}
+
+.page {
+	pointer-events: auto;
+	position: absolute;
+	top: 108px;
+	width: 350px;
+}
+
+.page-ingredients {
+	left: 150px;
+}
+
+.page-meals {
+	left: 628px;
+}
+
+.ingredient-slots {
+	display: grid;
+	grid-template-columns: repeat(4, 88px);
+	grid-auto-rows: 88px;
+	gap: 10px;
+}
+
+.basic-ingredients {
+	min-height: 272px;
+}
+
+.page-turner {
+	position: absolute;
+	top: 340px;
+	left: 0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 20px;
+	width: 382px;
+	color: var(--palette-36);
+	font-family: var(--game-font);
+	font-size: 32px;
+	line-height: 1;
+}
+
+.page-number {
+	width: 110px;
+	padding-top: 8px;
+	text-align: center;
+}
+
+.page-arrow {
+	width: 48px;
+	height: 48px;
+	padding: 8px 0 0;
+	border: none;
+	background: none;
+	color: var(--palette-36);
+	cursor: pointer;
+	font-family: var(--game-font);
+	font-size: 48px;
+	line-height: 1;
+}
+
+.page-arrow:hover {
+	color: var(--palette-17);
+}
+
+.page-arrow:active {
+	transform: translateY(3px);
+}
+
+.separator {
+	height: 3px;
+	width: 100%;
+	margin: 14px 0 14px;
+	border: none;
+	background: var(--palette-36);
+}
+
+.ingredient-slot {
+	position: relative;
+	margin: 0;
+	padding: 0;
+	border: none;
+	background: url("../textures/cookbook/mw.png") 0 0 / 100% 100% no-repeat;
+	cursor: default;
+}
+
+.ingredient-slot:has(.plus-icon) {
+	cursor: pointer;
+}
+
+.ingredient-icon {
+	position: absolute;
+	top: 35px;
+	left: 27px;
+	width: 35px;
+	height: 35px;
+	filter: var(--food-stroke);
+}
+
+.price {
+	position: absolute;
+	top: 11px;
+	left: 11px;
+	color: var(--palette-36);
+	font-family: var(--game-font);
+	font-size: 24px;
+	font-weight: bold;
+	line-height: 1;
+	white-space: nowrap;
+}
+
+.plus-icon {
+	position: absolute;
+	top: -3px;
+	right: 0;
+	width: 27px;
+	height: 28px;
+}
+
+button.ingredient-slot:enabled:active {
+	filter: brightness(0.85);
+	transform: translateY(3px);
+}
+
+.locked .ingredient-icon {
+	filter: brightness(0) var(--food-stroke);
+}
+
+.food-tooltip {
+	display: none;
+	position: absolute;
+	bottom: calc(100% + 6px);
+	left: 50%;
+	z-index: 10;
+	padding: 10px 14px;
+	border: 3px solid var(--palette-36);
+	background: var(--palette-5);
+	color: var(--palette-36);
+	font-family: var(--game-font);
+	font-size: 20px;
+	font-weight: bold;
+	line-height: 1;
+	text-align: center;
+	white-space: nowrap;
+	transform: translateX(-50%);
+	pointer-events: none;
+}
+
+.ingredient-slot:hover .food-tooltip,
+.ingredient-slot:focus-visible .food-tooltip {
+	display: block;
+}
+
+.food-name {
+	display: block;
+	position: relative;
+	top: 4px;
+	font-size: 32px;
+	text-transform: uppercase;
+}
+
+.recipe-ingredients {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	margin-top: 8px;
+}
+
+.locked .recipe-ingredients {
+	margin-top: 0;
+}
+
+.unknown-ingredient {
+	padding-top: 6px;
+	font-size: 32px;
+}
+
+.recipe-ingredient {
+	display: flex;
+	align-items: center;
+}
+
+.recipe-ingredient img {
+	width: 35px;
+	height: 35px;
+	filter: var(--food-stroke);
+}
+
+.recipe-ingredient + .recipe-ingredient::before {
+	content: "+";
+	font-family: var(--game-font);
+	margin: 0 12px;
+	font-size: 28px;
+}

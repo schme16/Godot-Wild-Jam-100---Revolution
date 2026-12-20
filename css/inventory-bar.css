@@ -1,0 +1,89 @@
+.inventory-bar {
+	box-sizing: border-box;
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) 3px minmax(0, 1fr);
+	/*Same scale as the rest of the scene, so the pixels match*/
+	width: 1147px;
+	height: 69px;
+	margin: 11px auto 0;
+	padding: 11px 11px 0;
+	background: url("../textures/scene_main/scene_main-toolbar.png") 0 0 / 100% 100% no-repeat;
+	image-rendering: pixelated;
+}
+
+.inventory-side {
+	display: flex;
+	align-items: center;
+	padding: 0 8px;
+}
+
+.inventory-divider {
+	margin: 4px 0 8px;
+	background: var(--palette-36);
+}
+
+.inventory-item {
+	position: relative;
+	flex: 0 1 56px;
+	min-width: 0;
+	height: 56px;
+}
+
+.inventory-item[draggable] {
+	cursor: grab;
+}
+
+.inventory-arrows {
+	display: flex;
+	margin-left: auto;
+}
+
+.inventory-arrow {
+	width: 36px;
+	height: 56px;
+	padding: 8px 0 0;
+	border: none;
+	background: none;
+	color: var(--palette-36);
+	cursor: pointer;
+	font-family: var(--game-font);
+	font-size: 40px;
+	line-height: 1;
+}
+
+.inventory-arrow:hover {
+	color: var(--palette-17);
+}
+
+/*Only moves the arrow, moving the whole button made it slip out from under the mouse*/
+.inventory-arrow:active {
+	padding-top: 14px;
+}
+
+/*None left in the bar, they're all being dragged or on their way here*/
+.inventory-item.away {
+	visibility: hidden;
+}
+
+.inventory-icon {
+	position: absolute;
+	/*Keep these off exact half pixels, or bits of the neighbouring sprites show up while dragging*/
+	top: 6.6px;
+	left: calc(50% - 17.9px);
+	width: 35px;
+	height: 35px;
+	filter: var(--food-stroke);
+}
+
+.inventory-count {
+	position: absolute;
+	right: 0;
+	bottom: -1px;
+	color: var(--palette-36);
+	font-family: var(--game-font);
+	font-size: 24px;
+	font-weight: bold;
+	line-height: 1;
+	/*Outlined in the bar colour so it can be read over the food*/
+	filter: drop-shadow(2px 0 var(--palette-4)) drop-shadow(-2px 0 var(--palette-4)) drop-shadow(0 2px var(--palette-4)) drop-shadow(0 -2px var(--palette-4));
+}

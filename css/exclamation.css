@@ -1,0 +1,14 @@
+.exclamation {
+	display: flex;
+	align-items: flex-end;
+	justify-content: center;
+	height: 100vh;
+}
+
+.exclamation-mark {
+	color: var(--palette-9);
+	font-family: var(--game-font);
+	font-size: 56px;
+	line-height: 1;
+	filter: var(--food-stroke);
+}

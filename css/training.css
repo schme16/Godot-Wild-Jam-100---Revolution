@@ -1,0 +1,37 @@
+/*Clicks go straight through the bubble, apart from the skip button*/
+.training {
+	pointer-events: none;
+}
+
+.training-text {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 4px;
+}
+
+.training-line {
+	max-width: 310px;
+	text-wrap: balance;
+}
+
+.training-name {
+	color: var(--palette-11);
+}
+
+.training-skip {
+	padding: 6px 6px 0;
+	border: none;
+	background: none;
+	color: var(--palette-37);
+	cursor: pointer;
+	font-family: var(--game-font);
+	font-size: 18px;
+	line-height: 1;
+	text-decoration: underline;
+	pointer-events: auto;
+}
+
+.training-skip:hover {
+	color: var(--palette-17);
+}

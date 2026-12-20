@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Food" format=3 uid="uid://b661e25nuxpl1"]
+
+[ext_resource type="Script" uid="uid://scpsotc78lnp" path="res://scripts/food.gd" id="1_food"]
+[ext_resource type="Resource" uid="uid://s2o3kyypfgiu" path="res://resources/ingredients/milk.tres" id="2_milk"]
+[ext_resource type="Resource" uid="uid://c78fekstrs6ol" path="res://resources/ingredients/flour.tres" id="3_flour"]
+[ext_resource type="Texture2D" uid="uid://db633vivng7vt" path="res://textures/ss_meals/pancakes.tres" id="4_art"]
+
+[resource]
+script = ExtResource("1_food")
+foodName = "Pancakes"
+texture = ExtResource("4_art")
+requiredIngredients = Array[ExtResource("1_food")]([ExtResource("2_milk"), ExtResource("3_flour")])
+cookTime = 8000
+cost = 10

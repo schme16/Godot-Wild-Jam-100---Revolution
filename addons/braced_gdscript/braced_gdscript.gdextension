@@ -1,0 +1,17 @@
+; Braced GDScript: write GDScript with { } blocks in .gdb files.
+; Editor-only: each .gdb is compiled to a plain .gd beside it, which is what games run, so exports need nothing
+; from this extension and work with every export template (web included).
+
+[configuration]
+entry_symbol = "braced_gdscript_library_init"
+compatibility_minimum = "4.5"
+reloadable = false
+
+[libraries]
+linux.editor.x86_64 = "bin/libbraced_gdscript.linux.editor.x86_64.so"
+linux.editor.arm64 = "bin/libbraced_gdscript.linux.editor.arm64.so"
+windows.editor.x86_64 = "bin/libbraced_gdscript.windows.editor.x86_64.dll"
+macos.editor = "bin/libbraced_gdscript.macos.editor.framework"
+
+[icons]
+BracedGDScript = "icons/braced_gdscript.svg"

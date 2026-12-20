@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Food" format=3 uid="uid://kgs8bu21iayy"]
+
+[ext_resource type="Script" uid="uid://scpsotc78lnp" path="res://scripts/food.gd" id="1_3f4rh"]
+[ext_resource type="Resource" uid="uid://b1mhebmm7c18h" path="res://resources/ingredients/apple.tres" id="2_frvur"]
+[ext_resource type="Resource" uid="uid://b31bdgpmif8d8" path="res://resources/ingredients/water.tres" id="3_3f4rh"]
+[ext_resource type="Texture2D" uid="uid://dje2agnt1sos" path="res://textures/ss_meals/juice_apple.tres" id="4_3f4rh"]
+
+[resource]
+script = ExtResource("1_3f4rh")
+foodName = "Apple Juice"
+texture = ExtResource("4_3f4rh")
+requiredIngredients = Array[ExtResource("1_3f4rh")]([ExtResource("2_frvur"), ExtResource("3_3f4rh")])
+cookTime = 3000
+cost = 3

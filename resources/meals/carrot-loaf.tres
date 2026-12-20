@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Food" format=3 uid="uid://cc3b5gahm6nq4"]
+
+[ext_resource type="Script" uid="uid://scpsotc78lnp" path="res://scripts/food.gd" id="1_food"]
+[ext_resource type="Resource" uid="uid://bh5ttr40wr683" path="res://resources/ingredients/bread.tres" id="2_bread"]
+[ext_resource type="Resource" uid="uid://d3v23f4ofsk1d" path="res://resources/ingredients/carrot.tres" id="3_carrot"]
+[ext_resource type="Texture2D" uid="uid://dsry4jyw1m0h" path="res://textures/ss_meals/carrot_loaf.tres" id="4_art"]
+
+[resource]
+script = ExtResource("1_food")
+foodName = "Carrot Loaf"
+texture = ExtResource("4_art")
+requiredIngredients = Array[ExtResource("1_food")]([ExtResource("2_bread"), ExtResource("3_carrot")])
+cookTime = 8000
+cost = 12

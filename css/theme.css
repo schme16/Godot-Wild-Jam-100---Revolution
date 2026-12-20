@@ -1,0 +1,95 @@
+@font-face {
+	font-family: "Custombet";
+	src: url("../fonts/custombet.ttf");
+	font-weight: 400;
+}
+
+@font-face {
+	font-family: "Custombet";
+	src: url("../fonts/custombet.ttf");
+	font-weight: 700;
+}
+
+/*The Lospec 500 palette - I just dumped it from frameling*/
+html {
+	--palette-1: #10121c;
+	--palette-2: #2c1e31;
+	--palette-3: #b0a7b8;
+	--palette-4: #f6e8e0;
+	--palette-5: #ffffff;
+	--palette-6: #4d3533;
+	--palette-7: #ac2847;
+	--palette-8: #94493a;
+	--palette-9: #ec273f;
+	--palette-10: #de5d3a;
+	--palette-11: #fa6e79;
+	--palette-12: #ffa2ac;
+	--palette-13: #ffd1d5;
+	--palette-14: #6e4c30;
+	--palette-15: #a26d3f;
+	--palette-16: #e98537;
+	--palette-17: #ce9248;
+	--palette-18: #f3a833;
+	--palette-19: #dab163;
+	--palette-20: #e8d282;
+	--palette-21: #f7f3b7;
+	--palette-22: #a6cb96;
+	--palette-23: #9de64e;
+	--palette-24: #5ab552;
+	--palette-25: #d3eed3;
+	--palette-26: #26854c;
+	--palette-27: #62a477;
+	--palette-28: #1e4044;
+	--palette-29: #006554;
+	--palette-30: #008b8b;
+	--palette-31: #36c5f4;
+	--palette-32: #6dead6;
+	--palette-33: #3859b3;
+	--palette-34: #3388de;
+	--palette-35: #3e3b65;
+	--palette-36: #5e5b8c;
+	--palette-37: #8c78a5;
+	--palette-38: #cc99ff;
+	--palette-39: #deceed;
+	--palette-40: #6b2643;
+	--palette-41: #9a4d76;
+	--palette-42: #c878af;
+}
+
+html {
+	--game-font: "Custombet", sans-serif;
+	--food-stroke: drop-shadow(1px 0 var(--palette-1)) drop-shadow(-1px 0 var(--palette-1)) drop-shadow(0 1px var(--palette-1)) drop-shadow(0 -1px var(--palette-1));
+	--outline-colour: var(--palette-6);
+}
+
+html,
+body {
+	margin: 0;
+	padding: 0;
+}
+
+.button {
+	padding: 14px 10px 6px;
+	border: 1px solid var(--palette-39);
+	border-radius: 6px;
+	background-color: var(--palette-5);
+	cursor: pointer;
+	transition: all 60ms ease-in-out;
+	width: 200px;
+	-godot-sound-press: url("../sfx/pop.ogg");
+	color: var(--palette-36);
+	font-family: var(--game-font);
+	font-size: 32px;
+	line-height: 1;
+	text-transform: uppercase;
+}
+
+.button:hover {
+	border-color: var(--palette-3);
+	background-color: var(--palette-39);
+}
+
+.button:active,
+.button:active:hover {
+	background-color: var(--palette-37);
+}

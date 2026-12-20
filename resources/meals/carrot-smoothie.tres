@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Food" format=3 uid="uid://b5vve55s5rmep"]
+
+[ext_resource type="Script" uid="uid://scpsotc78lnp" path="res://scripts/food.gd" id="1_jk5sl"]
+[ext_resource type="Resource" uid="uid://s2o3kyypfgiu" path="res://resources/ingredients/milk.tres" id="2_pg138"]
+[ext_resource type="Resource" uid="uid://d3v23f4ofsk1d" path="res://resources/ingredients/carrot.tres" id="3_xljga"]
+[ext_resource type="Texture2D" uid="uid://d0ko0h7kt2jnl" path="res://textures/ss_meals/smoothie_carrot.tres" id="4_ceg8s"]
+
+[resource]
+script = ExtResource("1_jk5sl")
+foodName = "Carrot Smoothie"
+texture = ExtResource("4_ceg8s")
+requiredIngredients = Array[ExtResource("1_jk5sl")]([ExtResource("2_pg138"), ExtResource("3_xljga")])
+cookTime = 5000
+cost = 8

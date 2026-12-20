@@ -1,0 +1,27 @@
+.price-button {
+	display: block;
+	box-sizing: border-box;
+	width: 100%;
+	height: 100vh;
+	padding: 12px 12px 9px;
+	border: 3px solid var(--palette-36);
+	font-size: 20px;
+	transition: none;
+	/*Buying already makes a sound*/
+	-godot-sound-press: none;
+}
+
+.price-button:hover {
+	border-color: var(--palette-36);
+	background-color: var(--palette-21);
+}
+
+/*Can't afford it*/
+.price-button:disabled,
+.price-button:disabled:hover,
+.price-button:disabled:active {
+	border-color: var(--palette-3);
+	background-color: var(--palette-39);
+	color: var(--palette-37);
+	cursor: default;
+}

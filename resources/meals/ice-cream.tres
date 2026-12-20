@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Food" format=3 uid="uid://bvusbj8excf5j"]
+
+[ext_resource type="Script" uid="uid://scpsotc78lnp" path="res://scripts/food.gd" id="1_yo7um"]
+[ext_resource type="Resource" uid="uid://dx20q20blxb8t" path="res://resources/ingredients/sugar.tres" id="2_6f5wu"]
+[ext_resource type="Resource" uid="uid://u6mxtav5jq72" path="res://resources/ingredients/cream.tres" id="3_nvppi"]
+[ext_resource type="Texture2D" uid="uid://c652to6q6lpro" path="res://textures/ss_meals/ice_cream.tres" id="4_hh1gx"]
+
+[resource]
+script = ExtResource("1_yo7um")
+foodName = "Ice Cream"
+texture = ExtResource("4_hh1gx")
+requiredIngredients = Array[ExtResource("1_yo7um")]([ExtResource("2_6f5wu"), ExtResource("3_nvppi")])
+cookTime = 8000
+cost = 12

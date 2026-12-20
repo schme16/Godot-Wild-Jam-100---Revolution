@@ -1,0 +1,10 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://by6harypac0at"]
+
+[ext_resource type="Shader" uid="uid://clploj7eh84km" path="res://shaders/pixel_outline.gdshader" id="1_y1026"]
+
+[resource]
+resource_local_to_scene = true
+shader = ExtResource("1_y1026")
+shader_parameter/outline_colour_a = Color(0, 0, 0, 1)
+shader_parameter/outline_colour_b = Color(0, 0, 0, 1)
+shader_parameter/width = 0.0

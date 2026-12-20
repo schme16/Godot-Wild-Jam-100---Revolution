@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Food" format=3 uid="uid://d1maxwdl77hi4"]
+
+[ext_resource type="Script" uid="uid://scpsotc78lnp" path="res://scripts/food.gd" id="1_food"]
+[ext_resource type="Resource" uid="uid://ct4cokprtiub8" path="res://resources/ingredients/corn.tres" id="2_corn"]
+[ext_resource type="Resource" uid="uid://u6mxtav5jq72" path="res://resources/ingredients/cream.tres" id="3_cream"]
+[ext_resource type="Texture2D" uid="uid://gvm6b7art02l" path="res://textures/ss_meals/creamed_corn.tres" id="4_art"]
+
+[resource]
+script = ExtResource("1_food")
+foodName = "Creamed Corn"
+texture = ExtResource("4_art")
+requiredIngredients = Array[ExtResource("1_food")]([ExtResource("2_corn"), ExtResource("3_cream")])
+cookTime = 6000
+cost = 11

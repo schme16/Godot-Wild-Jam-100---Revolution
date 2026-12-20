@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<title>Pause Menu</title>
+	<link rel="stylesheet" href="../css/theme.css">
+	<link rel="stylesheet" href="../css/menu.css">
+	<link rel="stylesheet" href="../css/pause-menu.css">
+</head>
+<body class="pause-page">
+<div class="menu-wrapper">
+	<h1 class="menu-title">Paused</h1>
+	<button class="button menu-item" on:click="gm.resumeGame()">Resume</button>
+	<button class="button menu-item" on:click="gm.openOptions()">Options</button>
+	<button class="button menu-item" on:click="gm.quitToMenu()">Main menu</button>
+</div>
+</body>
+</html>

@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://ce1b85n2odaec"]
+
+[ext_resource type="HtmlDocument" path="res://html/options.html" id="1_options"]
+[ext_resource type="CssStyleSheet" path="res://css/options.css" id="2_options"]
+[ext_resource type="Script" uid="uid://d1hqsgrbsmfum" path="res://scripts/main_menu.gd" id="3_options"]
+
+[node name="Options" type="HtmlView" unique_id=987081051]
+process_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 22
+size_flags_vertical = 22
+document = ExtResource("1_options")
+stylesheets = Array[CssStyleSheet]([ExtResource("2_options")])
+script = ExtResource("3_options")

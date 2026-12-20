@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://bjee4cu0rhist"]
+
+[ext_resource type="HtmlDocument" path="res://html/pause-menu.html" id="1_pause"]
+[ext_resource type="CssStyleSheet" path="res://css/pause-menu.css" id="2_pause"]
+[ext_resource type="Script" uid="uid://d1hqsgrbsmfum" path="res://scripts/main_menu.gd" id="3_pause"]
+
+[node name="PauseMenu" type="HtmlView" unique_id=1125173707]
+process_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 22
+size_flags_vertical = 22
+document = ExtResource("1_pause")
+stylesheets = Array[CssStyleSheet]([ExtResource("2_pause")])
+script = ExtResource("3_pause")

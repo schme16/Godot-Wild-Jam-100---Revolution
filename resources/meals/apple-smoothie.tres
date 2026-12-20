@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Food" format=3 uid="uid://4ueeomtaoog2"]
+
+[ext_resource type="Script" uid="uid://scpsotc78lnp" path="res://scripts/food.gd" id="1_nuulg"]
+[ext_resource type="Resource" uid="uid://s2o3kyypfgiu" path="res://resources/ingredients/milk.tres" id="2_tsesk"]
+[ext_resource type="Resource" uid="uid://b1mhebmm7c18h" path="res://resources/ingredients/apple.tres" id="3_n57sj"]
+[ext_resource type="Texture2D" uid="uid://dygs6dfgjqslq" path="res://textures/ss_meals/smoothie_apple.tres" id="4_s218h"]
+
+[resource]
+script = ExtResource("1_nuulg")
+foodName = "Apple Smoothie"
+texture = ExtResource("4_s218h")
+requiredIngredients = Array[ExtResource("1_nuulg")]([ExtResource("2_tsesk"), ExtResource("3_n57sj")])
+cookTime = 5000
+cost = 8

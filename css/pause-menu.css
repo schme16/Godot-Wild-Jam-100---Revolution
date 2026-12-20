@@ -1,0 +1,3 @@
+.pause-page {
+	background: color-mix(in srgb, var(--palette-2) 75%, transparent);
+}

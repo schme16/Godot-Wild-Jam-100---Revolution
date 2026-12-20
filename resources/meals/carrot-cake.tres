@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Food" format=3 uid="uid://pk6faoftbyx1"]
+
+[ext_resource type="Script" uid="uid://scpsotc78lnp" path="res://scripts/food.gd" id="1_food"]
+[ext_resource type="Resource" uid="uid://d3v23f4ofsk1d" path="res://resources/ingredients/carrot.tres" id="2_carrot"]
+[ext_resource type="Resource" uid="uid://c78fekstrs6ol" path="res://resources/ingredients/flour.tres" id="3_flour"]
+[ext_resource type="Texture2D" path="res://textures/ss_meals/carrot_cake.tres" id="4_art"]
+
+[resource]
+script = ExtResource("1_food")
+foodName = "Carrot Cake"
+texture = ExtResource("4_art")
+requiredIngredients = Array[ExtResource("1_food")]([ExtResource("2_carrot"), ExtResource("3_flour")])
+cookTime = 10000
+cost = 9

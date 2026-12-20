@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Food" format=3 uid="uid://ctdmgya2w2se"]
+
+[ext_resource type="Script" uid="uid://scpsotc78lnp" path="res://scripts/food.gd" id="1_food"]
+[ext_resource type="Resource" uid="uid://bh5ttr40wr683" path="res://resources/ingredients/bread.tres" id="2_bread"]
+[ext_resource type="Resource" uid="uid://dx20q20blxb8t" path="res://resources/ingredients/sugar.tres" id="3_sugar"]
+
+[resource]
+script = ExtResource("1_food")
+foodName = "Iced Bun"
+requiredIngredients = Array[ExtResource("1_food")]([ExtResource("2_bread"), ExtResource("3_sugar")])
+cookTime = 8000
+cost = 13

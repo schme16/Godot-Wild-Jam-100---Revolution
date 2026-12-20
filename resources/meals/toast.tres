@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Food" format=3 uid="uid://dag0ulswe0l36"]
+
+[ext_resource type="Script" uid="uid://scpsotc78lnp" path="res://scripts/food.gd" id="1_utavl"]
+[ext_resource type="Resource" uid="uid://bh5ttr40wr683" path="res://resources/ingredients/bread.tres" id="2_kg83w"]
+[ext_resource type="Resource" uid="uid://dvjb5voyduqv6" path="res://resources/ingredients/butter.tres" id="3_3otnt"]
+[ext_resource type="Texture2D" uid="uid://7p44pvh3gs4i" path="res://textures/ss_meals/toast.tres" id="3_kg83w"]
+
+[resource]
+script = ExtResource("1_utavl")
+foodName = "Toast"
+texture = ExtResource("3_kg83w")
+requiredIngredients = Array[ExtResource("1_utavl")]([ExtResource("2_kg83w"), ExtResource("3_3otnt")])
+cookTime = 4000
+cost = 14

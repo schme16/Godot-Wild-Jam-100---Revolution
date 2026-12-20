@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Food" format=3 uid="uid://dauh4pmlhfg01"]
+
+[ext_resource type="Script" uid="uid://scpsotc78lnp" path="res://scripts/food.gd" id="1_food"]
+[ext_resource type="Resource" uid="uid://c0qbhglsgf7mq" path="res://resources/ingredients/bacon.tres" id="2_bacon"]
+[ext_resource type="Resource" uid="uid://s2o3kyypfgiu" path="res://resources/ingredients/milk.tres" id="3_milk"]
+[ext_resource type="Texture2D" uid="uid://cyffjim5ht4uw" path="res://textures/ss_meals/bacon_shake.tres" id="4_art"]
+
+[resource]
+script = ExtResource("1_food")
+foodName = "Bacon Shake"
+texture = ExtResource("4_art")
+requiredIngredients = Array[ExtResource("1_food")]([ExtResource("2_bacon"), ExtResource("3_milk")])
+cookTime = 5000
+cost = 13

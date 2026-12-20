@@ -1,0 +1,42 @@
+.ghost {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	height: 100vh;
+	animation: ghost-fade 700ms linear forwards;
+}
+
+.ghost.held {
+	opacity: 0.7;
+	animation: none;
+}
+
+
+.ghost-food {
+	position: relative;
+	top: 0.1px;
+	left: 0.1px;
+	width: 35px;
+	height: 35px;
+	image-rendering: pixelated;
+	filter: var(--food-stroke);
+}
+
+.ghost-money {
+	color: var(--palette-21);
+	font-family: var(--game-font);
+	font-size: 32px;
+	font-weight: bold;
+	white-space: nowrap;
+	filter: var(--food-stroke);
+}
+
+
+@keyframes ghost-fade {
+	0%, 85% {
+		opacity: 0.7;
+	}
+	100% {
+		opacity: 0.2;
+	}
+}
